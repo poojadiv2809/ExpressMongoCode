@@ -1,0 +1,22 @@
+div{
+    text-align: center;
+    background-color: aqua;
+    max-width: 400px;
+    margin-left: 550px;
+    margin-top: 50px;
+    border: 5px solid black ;
+}
+div input{
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+
+}
+button{
+    background-color: bisque;
+    padding: 10px;
+    border: none;
+    margin-bottom: 5px;
+    font-weight: bold;
+
+}
